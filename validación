@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Validación completada</title>
+<style>
+body{
+    background:#111;
+    color:#00ff66;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    padding-top:100px;
+}
+h1{font-size:40px;}
+p{font-size:22px;}
+</style>
+</head>
+<body>
+
+<h1>⚠️ VALIDACIÓN COMPLETADA ⚠️</h1>
+
+<p> Has sido seleccionado para el programa: </p>
+
+<p> "Personas que hacen clic en cualquier enlace"</p>
+
+<p><strong>Procederemos a robar su deliciosisímo pack😋 y vaciar sus cuentas bancarias.🙂‍↔️ </p>
+
+
+
+<p>❤️</p>
+
+</body>
+</html>
